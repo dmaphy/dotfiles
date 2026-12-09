@@ -96,7 +96,7 @@ source <(carapace _carapace zsh)
 
 source /usr/share/bash-completion/completions/azure-cli
 source /usr/share/bash-completion/completions/timew
-source /usr/share/bash-completion/completions/kubie.bash
+#source /usr/share/bash-completion/completions/kubie.bash
 #source $HOME/.bash_completions/_openstack
 #eval "$(_YAOOKCTL_COMPLETE=zsh_source yaookctl)"
 eval "$(direnv hook zsh)"
